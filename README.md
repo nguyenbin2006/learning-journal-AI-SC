@@ -16,3 +16,8 @@ My 24-week learning journey in:
 - Variables and Data Types
 - Input and Output
 - Boolean and Conditional Statements
+
+### Day 2: For loop và range
+- Python 3.11.9
+- for, range, list, counter,string
+- Accumulator with For Loop
