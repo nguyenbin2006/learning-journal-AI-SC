@@ -30,8 +30,8 @@ My 24-week learning journey in:
 - Nếu điều kiện là False ngay từ đầu, vòng lặp không chạy lần nào.
 - Python thực thi các câu lệnh theo thứ tự từ trên xuống dưới.
 
-# Day 04 – Python Lists & Dictionaries
-## Learning Objectives
+### Day 04 – Python Lists & Dictionaries
+#### Learning Objectives
 - Understand Python Lists and Dictionaries.
 - Perform data access, insertion, update, and deletion.
 - Use built-in functions and common methods.
@@ -39,7 +39,7 @@ My 24-week learning journey in:
 - Filter data and count frequency.
 - Apply Python fundamentals to AI and Cybersecurity.
 
-### Lists
+#### Lists
 - Indexing and negative indexing.
 - append(), insert(), remove(), pop(), clear().
 - sort(), reverse(), count(), index().
@@ -47,7 +47,7 @@ My 24-week learning journey in:
 - Membership operators: in and not in.
 - List traversal using for loops and enumerate().
 
-### Dictionaries
+#### Dictionaries
 - Key-value pairs.
 - Unique keys and duplicate values.
 - Adding, updating, and deleting entries.
@@ -55,14 +55,14 @@ My 24-week learning journey in:
 - Dictionary traversal and filtering.
 - Frequency counting.
 
-## Lessons Learned
+#### Lessons Learned
 - Dictionary keys must be unique.
 - Duplicate keys overwrite previous values.
 - The get() method returns a default value when a key does not exist.
 - Frequency counting is useful for data analysis and security log analysis.
 - Combining related operations in a single loop can reduce unnecessary iterations.
 
-## Areas for Improvement
+#### Areas for Improvement
 - Improve dry-run and code-tracing skills.
 - Practice tracking variable changes.
 - Improve variable naming and code readability.
