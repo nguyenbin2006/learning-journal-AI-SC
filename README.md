@@ -67,3 +67,29 @@ My 24-week learning journey in:
 - Practice tracking variable changes.
 - Improve variable naming and code readability.
 - Continue practicing technical English.
+### Day 05 – Python Functions
+#### Learning Objectives
+- Understand Python functions and the `def` keyword.
+- Understand parameters and arguments.
+- Differentiate between `print()` and `return`.
+- Understand local and global scope.
+- Write function docstrings.
+- Improve code reusability and modular programming.
+- Handle empty inputs and edge cases.
+
+#### Lessons Learned
+- Initialize variables before loops when necessary.
+- An empty list results in zero loop iterations.
+- Functions should have clear responsibilities.
+- Avoid unnecessary dependencies on global variables.
+- Reuse functions instead of duplicating logic.
+- Test edge cases to prevent logical errors.
+- Track direct and indirect function calls carefully.
+
+#### Daily Project – Number Statistics Toolkit
+- Built a Python toolkit with five functions:
+- calculate_sum()
+- calculate_average()
+- find_max()
+- find_min()
+- count_even_odd()
