@@ -1,0 +1,7 @@
+Numbers: [10, -5, 20, 0, -10, 30, 15, -20]
+Count: 8
+Total: 40
+Average: 5.0
+Positive: 4
+Negative: 3
+Zero: 1
