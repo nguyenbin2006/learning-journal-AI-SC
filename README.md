@@ -93,3 +93,54 @@ My 24-week learning journey in:
 - find_max()
 - find_min()
 - count_even_odd()
+
+# Day 06 – Python File Handling & Computer Basics
+
+## Learning Objectives
+
+- Read and write text files using Python.
+- Read and process CSV data.
+- Understand absolute and relative file paths.
+- Understand operating system fundamentals.
+- Understand CPU, RAM, SSD, programs, and processes.
+- Monitor system processes using psutil.
+
+## Practical Labs
+
+- Number Statistics
+- Text File Report Generator
+- CSV Reader
+- CSV Dictionary Reader
+- File Inspector
+- System Process Monitor
+
+## System Process Monitor
+
+The program collects and analyzes system process information using the psutil library.
+
+### Features
+
+- Display process ID, parent process ID, and process name.
+- Calculate resident memory usage in MiB.
+- Count total processes.
+- Count processes named python.exe.
+- Identify processes using at least 100 MiB of memory.
+- Find the process with the highest RSS.
+- Handle unavailable memory information.
+- Generate a text report.
+
+## Key Lessons
+
+- File handling and context managers.
+- Counter and accumulator patterns.
+- Short-circuit evaluation.
+- Handling missing values.
+- Maximum value algorithms.
+- Basic system monitoring.
+
+## Learning Status
+
+- Core practical labs: Completed
+- CSV writing: Pending
+- Number File Analyzer mini project: Pending
+- Final checkpoint: Pending
