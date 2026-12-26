@@ -1,4 +1,4 @@
-        # AI & Cybersecurity Learning Journey
+# AI & Cybersecurity Learning Journey
 
 My 24-week learning journey in:
 
